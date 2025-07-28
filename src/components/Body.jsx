@@ -115,7 +115,7 @@ export default function Body() {
             <p className="text-lg sm:text-xl">+</p>
             <ol className="code list-disc font-black text-start text-xs sm:text-sm md:text-base leading-relaxed text-[#BFDBFE] pl-4 md:pl-0">
               <li>Automated</li>
-              <li>Support Vite & Next</li>
+              <li>Supports Vite & Next</li>
               <li>Git repo initialization</li>
               <li>
                 Multi language support <br />
