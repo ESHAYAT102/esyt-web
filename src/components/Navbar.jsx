@@ -7,7 +7,7 @@ export default function Navbar() {
             href="/"
             className="text-[#93c5fd] font-black text-xl sm:text-2xl md:text-3xl"
           >
-            esyt
+            <img className="w-32" src="logo.png" />
           </a>
         </div>
         <div className="flex gap-3 sm:gap-5 align-middle items-center">
