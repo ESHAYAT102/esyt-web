@@ -63,7 +63,13 @@ export default function Footer() {
         >
           esyt@eshayat.com
         </a>
-        <p>&copy; {new Date().getFullYear()} Eshayat. All rights reserved.</p>
+        <p>
+          &copy; {new Date().getFullYear()}{" "}
+          <a className="underline" href="https://eshayat.com">
+            Eshayat
+          </a>
+          . All rights reserved.
+        </p>
       </div>
     </footer>
   );
