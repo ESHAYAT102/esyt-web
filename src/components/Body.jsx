@@ -1,4 +1,23 @@
+import { useState } from "react";
+
 export default function Body() {
+  const [showNotification, setShowNotification] = useState(false);
+  const [notificationVisible, setNotificationVisible] = useState(false);
+
+  const copyToClipboard = (text) => {
+    try {
+      navigator.clipboard?.writeText(text);
+      setShowNotification(true);
+      setTimeout(() => {
+        setNotificationVisible(true);
+      }, 10);
+      setTimeout(() => {
+        setNotificationVisible(false);
+        setTimeout(() => setShowNotification(false), 300);
+      }, 3000);
+    } catch (err) {}
+  };
+
   return (
     <div className="bg-slate-950 text-slate-200">
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
@@ -9,9 +28,7 @@ export default function Body() {
           Selectively install the dependencies you need and start coding right
           up!
         </p>
-        <div className="border-2 border-[#1f354f] bg-slate-900 py-3 sm:py-4 md:py-5 px-3 sm:px-4 md:px-7 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl overflow-x-auto">
-          <img src="install.png" />
-        </div>
+        <img className="max-w-220" src="install.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -20,9 +37,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           git init
         </p>
-        <div className="border-2 border-[#1f354f] bg-slate-900 py-3 sm:py-4 md:py-5 px-3 sm:px-4 md:px-7 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl overflow-x-auto">
-          <img src="git.png" />
-        </div>
+        <img className="max-w-220" src="git.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -31,9 +46,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           bun i
         </p>
-        <div className="border-2 border-[#1f354f] bg-slate-900 py-3 sm:py-4 md:py-5 px-3 sm:px-4 md:px-7 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl overflow-x-auto">
-          <img src="bun_i.png" />
-        </div>
+        <img className="max-w-220" src="bun_i.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -42,9 +55,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           bun run dev
         </p>
-        <div className="border-2 border-[#1f354f] bg-slate-900 py-3 sm:py-4 md:py-5 px-3 sm:px-4 md:px-7 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl overflow-x-auto">
-          <img src="dev.png" />
-        </div>
+        <img className="max-w-220" src="dev.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -80,7 +91,19 @@ export default function Body() {
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <div className="border-2 border-[#1f354f] bg-gradient-to-br from-[#172554] to-[#38456F] p-3 sm:p-4 md:p-10 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl flex flex-col gap-4 sm:gap-6 md:gap-10">
-          <div className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1">
+          <div
+            className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
+            role="button"
+            tabIndex={0}
+            title="Click to copy"
+            onClick={() => copyToClipboard("npm create esyt@latest")}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                copyToClipboard("npm create esyt@latest");
+              }
+            }}
+          >
             <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
               npm
             </p>
@@ -88,7 +111,19 @@ export default function Body() {
               npm create esyt@latest
             </p>
           </div>
-          <div className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1">
+          <div
+            className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
+            role="button"
+            tabIndex={0}
+            title="Click to copy"
+            onClick={() => copyToClipboard("bun create esyt@latest")}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                copyToClipboard("bun create esyt@latest");
+              }
+            }}
+          >
             <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
               bun
             </p>
@@ -96,7 +131,19 @@ export default function Body() {
               bun create esyt@latest
             </p>
           </div>
-          <div className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1">
+          <div
+            className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
+            role="button"
+            tabIndex={0}
+            title="Click to copy"
+            onClick={() => copyToClipboard("pnpm create esyt@latest")}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                copyToClipboard("pnpm create esyt@latest");
+              }
+            }}
+          >
             <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
               pnpm
             </p>
@@ -106,6 +153,29 @@ export default function Body() {
           </div>
         </div>
       </section>
+      {showNotification && (
+        <div
+          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${
+            notificationVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-10"
+          }`}
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            className="h-4 w-4 sm:h-5 sm:w-5"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+          >
+            <path
+              fillRule="evenodd"
+              d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+              clipRule="evenodd"
+            />
+          </svg>
+          <span className="font-medium">Copied to clipboard!</span>
+        </div>
+      )}
     </div>
   );
 }
