@@ -60,6 +60,18 @@ export default function Banner() {
             </svg>
           </span>
         </button>
+        <div className="sm:hidden mt-6">
+          <a
+            href="https://www.producthunt.com/products/esyt?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-esyt"
+            target="_blank"
+          >
+            <img
+              src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1007625&theme=dark&t=1755727910914"
+              alt="ESYT - The&#0032;Fastest&#0032;&#0038;&#0032;The&#0032;Cleanest&#0032;Way&#0032;To&#0032;Start&#0032;A&#0032;React&#0032;Project&#0046; | Product Hunt"
+              className="h-10 mx-auto"
+            />
+          </a>
+        </div>
       </div>
 
       {/* Notification component */}

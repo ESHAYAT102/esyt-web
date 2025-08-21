@@ -28,7 +28,7 @@ export default function Body() {
           Selectively install the dependencies you need and start coding right
           up!
         </p>
-        <img className="max-w-220" src="install.png" />
+        <img className="max-w-90 lg:max-w-220" src="install.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -37,7 +37,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           git init
         </p>
-        <img className="max-w-220" src="git.png" />
+        <img className="max-w-90 lg:max-w-220" src="git.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -46,7 +46,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           bun i
         </p>
-        <img className="max-w-220" src="bun_i.png" />
+        <img className="max-w-90 lg:max-w-220" src="bun_i.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">
@@ -55,7 +55,7 @@ export default function Body() {
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
           bun run dev
         </p>
-        <img className="max-w-220" src="dev.png" />
+        <img className="max-w-90 lg:max-w-220" src="dev.png" />
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <h2 className="w-full max-w-2xl mx-auto text-xl sm:text-2xl md:text-3xl font-bold text-[#BFDBFE] px-2">

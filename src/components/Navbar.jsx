@@ -11,7 +11,7 @@ export default function Navbar() {
           </a>
         </div>
         <div className="flex gap-3 sm:gap-5 align-middle items-center">
-          <div>
+          <div className="hidden sm:block">
             <a
               href="https://www.producthunt.com/products/esyt?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-esyt"
               target="_blank"
