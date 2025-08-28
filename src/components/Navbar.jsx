@@ -12,6 +12,23 @@ export default function Navbar() {
         </div>
         <div className="flex gap-3 sm:gap-5 align-middle items-center">
           <div>
+            <a target="_blank" href="https://producthunt.com/products/esyt">
+              <svg
+                className="w-6 h-7 sm:w-8 sm:h-9 md:w-10 md:h-12"
+                width="200"
+                height="200"
+                viewBox="0 0 200 200"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M113.367 70H84.9917V100H113.367C117.345 100 121.16 98.4196 123.973 95.6066C126.786 92.7936 128.367 88.9782 128.367 85C128.367 81.0217 126.786 77.2064 123.973 74.3934C121.16 71.5804 117.345 70 113.367 70ZM100 0C44.7667 0 0 44.7667 0 100C0 155.233 44.7667 200 100 200C155.233 200 200 155.233 200 100C200 44.7667 155.233 0 100 0ZM113.367 120H84.9917V150H65.0083V50H113.375C122.658 50.0011 131.56 53.6897 138.123 60.2542C144.685 66.8188 148.372 75.7216 148.371 85.0042C148.37 94.2867 144.681 103.189 138.117 109.752C131.552 116.315 122.649 120.001 113.367 120Z"
+                  fill="#BFDBFE"
+                />
+              </svg>
+            </a>
+          </div>
+          <div>
             <a target="_blank" href="https://github.com/ESHAYAT102/esyt">
               <svg
                 className="w-6 h-7 sm:w-8 sm:h-9 md:w-10 md:h-12"
@@ -28,7 +45,7 @@ export default function Navbar() {
             </a>
           </div>
           <div>
-            <a target="_blank" href="https://www.npmjs.com/package/create-esyt">
+            <a target="_blank" href="https://npmjs.com/package/create-esyt">
               <svg
                 className="w-6 h-7 sm:w-8 sm:h-9 md:w-10 md:h-12"
                 width="200"
