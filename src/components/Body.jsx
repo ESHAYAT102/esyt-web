@@ -15,7 +15,7 @@ export default function Body() {
         setNotificationVisible(false);
         setTimeout(() => setShowNotification(false), 300);
       }, 3000);
-    } catch (err) {}
+    } catch (err) { }
   };
 
   return (
@@ -153,13 +153,46 @@ export default function Body() {
           </div>
         </div>
       </section>
+      <section id="docs" className="my-12 sm:my-16 bg-[#060714] border-2 border-[#282E43] rounded-4xl p-6 sm:p-10 w-200 mx-auto">
+        <h2 className="text-xl sm:text-2xl font-bold text-[#BFDBFE]">Quick Docs</h2>
+        <div
+          className="p-2 mt-4 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
+          role="button"
+          tabIndex={0}
+          title="Click to copy"
+          onClick={() => copyToClipboard("bun create esyt@latest -- --yes --tailwindcss --dotenv -code -dev")}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              copyToClipboard("bun create esyt@latest -- --yes --tailwindcss --dotenv -code -dev");
+            }
+          }}
+        >
+          <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
+            bun
+          </p>
+          <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
+            bun create esyt@latest -- --yes --tailwindcss --dotenv -code -dev
+          </p>
+        </div>
+        <div className="mt-3 text-sm sm:text-base text-[#93c5fd]">
+          <strong>Common flags:</strong>
+          <ul className="list-disc ml-5 mt-2">
+            <li><code>-vite</code> / <code>-next</code> — choose framework</li>
+            <li><code>-js</code> / <code>-ts</code> — choose language</li>
+            <li><code>--&lt;pkg&gt;</code> or <code>-&lt;pkg&gt;</code> — install package (e.g. <code>--tailwindcss</code>)</li>
+            <li><code>--yes</code> — accept sensible defaults (non-interactive)</li>
+            <li><code>--dry-run</code> — show commands without running</li>
+          </ul>
+          <p className="mt-2">Note: when using <code>bun create</code>, add <code>--</code> to forward flags, e.g. <code>bun create esyt@latest -- --yes</code>.</p>
+        </div>
+      </section>
       {showNotification && (
         <div
-          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${
-            notificationVisible
-              ? "opacity-100 translate-y-0"
-              : "opacity-0 translate-y-10"
-          }`}
+          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${notificationVisible
+            ? "opacity-100 translate-y-0"
+            : "opacity-0 translate-y-10"
+            }`}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
