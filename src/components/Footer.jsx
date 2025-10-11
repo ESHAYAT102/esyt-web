@@ -11,7 +11,7 @@ export default function Footer() {
 
         <button
           onClick={() => {
-            navigator.clipboard.writeText("bun create esyt@latest");
+            navigator.clipboard.writeText("bun create esyt");
             // First show the notification element but with invisible state
             setShowNotification(true);
             // Small delay before making it visible to ensure the fade-in animation works
@@ -28,7 +28,7 @@ export default function Footer() {
           }}
           className="code bg-slate-950 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-4 sm:mt-6 cursor-pointer text-sm sm:text-base hover:bg-slate-900 transition-colors duration-200"
         >
-          bun create esyt@latest
+          bun create esyt
         </button>
 
         {/* Notification component */}

@@ -116,11 +116,11 @@ export default function Body() {
             role="button"
             tabIndex={0}
             title="Click to copy"
-            onClick={() => copyToClipboard("bun create esyt@latest")}
+            onClick={() => copyToClipboard("bun create esyt")}
             onKeyDown={(e) => {
               if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                copyToClipboard("bun create esyt@latest");
+                copyToClipboard("bun create esyt");
               }
             }}
           >
@@ -128,7 +128,7 @@ export default function Body() {
               bun
             </p>
             <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
-              bun create esyt@latest
+              bun create esyt
             </p>
           </div>
           <div
@@ -161,11 +161,11 @@ export default function Body() {
             role="button"
             tabIndex={0}
             title="Click to copy"
-            onClick={() => copyToClipboard("bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev")}
+            onClick={() => copyToClipboard("bun create esyt -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev")}
             onKeyDown={(e) => {
               if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                copyToClipboard("bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev");
+                copyToClipboard("bun create esyt -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev");
               }
             }}
           >
@@ -173,7 +173,7 @@ export default function Body() {
               bun
             </p>
             <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
-              bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev
+              bun create esyt -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev
             </p>
           </div>
           <div className="text-sm sm:text-base text-[#93c5fd]">
@@ -189,7 +189,7 @@ export default function Body() {
               <li><code>-dev</code> — start a dev server after installation. Use '-no-dev' to not automatically start the dev server after installation.</li>
               <li><code>-yes</code> — use -yes to set everything to default and true</li>
             </ul>
-            <p className="mt-2">Note: when using <code>bun create</code>, add <code>--</code> to forward flags, e.g. <code>bun create esyt@latest -- -yes</code>.</p>
+            <p className="mt-2">Note: when using <code>bun create</code>, add <code>--</code> to forward flags, e.g. <code>bun create esyt -- -yes</code>.</p>
             <p className="mt-2">Run bun 'create esyt@latest -h' for more details.</p>
           </div>
         </div>
