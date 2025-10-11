@@ -91,6 +91,26 @@ export default function Body() {
       </section>
       <section className="my-8 sm:my-12 md:my-16 lg:my-32 flex flex-col text-center justify-center items-center px-4 sm:px-6">
         <div className="border-2 border-[#1f354f] bg-gradient-to-br from-[#172554] to-[#38456F] p-3 sm:p-4 md:p-10 mt-6 sm:mt-8 md:mt-12 w-full max-w-3xl rounded-xl sm:rounded-2xl flex flex-col gap-4 sm:gap-6 md:gap-10">
+           <div
+            className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
+            role="button"
+            tabIndex={0}
+            title="Click to copy"
+            onClick={() => copyToClipboard("bun create esyt")}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                copyToClipboard("bun create esyt");
+              }
+            }}
+          >
+            <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
+              bun
+            </p>
+            <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
+              bun create esyt
+            </p>
+          </div>
           <div
             className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
             role="button"
@@ -109,26 +129,6 @@ export default function Body() {
             </p>
             <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
               npm create esyt@latest
-            </p>
-          </div>
-          <div
-            className="p-2 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
-            role="button"
-            tabIndex={0}
-            title="Click to copy"
-            onClick={() => copyToClipboard("bun create esyt")}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") {
-                e.preventDefault();
-                copyToClipboard("bun create esyt");
-              }
-            }}
-          >
-            <p className="text-[#BFDBFE] bg-slate-800 px-2 sm:px-3 py-2 w-fit font-bold border border-[#1f354f] rounded-[8px] text-sm sm:text-base">
-              bun
-            </p>
-            <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
-              bun create esyt
             </p>
           </div>
           <div
