@@ -153,7 +153,7 @@ export default function Body() {
           </div>
         </div>
       </section>
-      <section id="docs" className="my-12 sm:my-16 bg-[#060714] border-2 border-[#282E43] rounded-4xl p-6 sm:p-10 w-200 mx-auto">
+      <section id="docs" className="my-12 sm:my-16 bg-[#060714] border-2 border-[#282E43] rounded-4xl p-6 sm:p-10 max-w-220 mx-auto">
         <h2 className="text-xl sm:text-2xl font-bold text-[#BFDBFE]">Quick Docs</h2>
         <div
           className="p-2 mt-4 bg-slate-900 border border-[#1f354f] rounded-xl sm:rounded-2xl flex-1 cursor-pointer"
