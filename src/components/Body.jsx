@@ -53,7 +53,7 @@ export default function Body() {
           Automatically Start Development Server
         </h2>
         <p className="code bg-slate-900 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-3 sm:mt-4 md:mt-6 w-fit mx-auto text-sm sm:text-base">
-          bun run dev
+          bun dev
         </p>
         <img className="max-w-90 lg:max-w-220" src="dev.png" />
       </section>
