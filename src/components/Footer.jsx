@@ -11,7 +11,7 @@ export default function Footer() {
 
         <button
           onClick={() => {
-            navigator.clipboard.writeText("bun create esyt");
+            navigator.clipboard.writeText("bun create esyt@latest");
             // First show the notification element but with invisible state
             setShowNotification(true);
             // Small delay before making it visible to ensure the fade-in animation works
@@ -28,17 +28,16 @@ export default function Footer() {
           }}
           className="code bg-slate-950 border border-[#1f354f] px-3 sm:px-4 py-2 rounded-lg mt-4 sm:mt-6 cursor-pointer text-sm sm:text-base hover:bg-slate-900 transition-colors duration-200"
         >
-          bun create esyt
+          bun create esyt@latest
         </button>
 
         {/* Notification component */}
         {showNotification && (
           <div
-            className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${
-              notificationVisible
-                ? "opacity-100 translate-y-0"
-                : "opacity-0 translate-y-10"
-            }`}
+            className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${notificationVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-10"
+              }`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"

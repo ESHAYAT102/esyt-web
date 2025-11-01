@@ -25,7 +25,7 @@ export default function Banner() {
         />
         <button
           onClick={() => {
-            navigator.clipboard.writeText("bun create esyt");
+            navigator.clipboard.writeText("bun create esyt@latest");
             // First show the notification element but with invisible state
             setShowNotification(true);
             // Small delay before making it visible to ensure the fade-in animation works
@@ -42,8 +42,8 @@ export default function Banner() {
           }}
           className="text-[#BFDBFE] code mt-8 sm:mt-10 md:mt-12 py-3 sm:py-4 px-4 sm:px-6 text-sm sm:text-base md:text-xl font-black flex gap-2 sm:gap-4 justify-center align-middle items-center rounded-xl sm:rounded-2xl bg-[#BFDBFE20] backdrop-blur-md cursor-pointer hover:bg-[#BFDBFE30] transition-colors duration-200"
         >
-          <span className="hidden sm:inline">bun create esyt</span>
-          <span className="sm:hidden">bun create esyt</span>
+          <span className="hidden sm:inline">bun create esyt@latest</span>
+          <span className="sm:hidden">bun create esyt@latest</span>
           <span>
             <svg
               viewBox="0 0 6.35 6.35"
@@ -65,11 +65,10 @@ export default function Banner() {
       {/* Notification component */}
       {showNotification && (
         <div
-          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${
-            notificationVisible
-              ? "opacity-100 translate-y-0"
-              : "opacity-0 translate-y-10"
-          }`}
+          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${notificationVisible
+            ? "opacity-100 translate-y-0"
+            : "opacity-0 translate-y-10"
+            }`}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
