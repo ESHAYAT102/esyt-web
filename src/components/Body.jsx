@@ -36,11 +36,11 @@ export default function Body() {
             role="button"
             tabIndex={0}
             title="Click to copy"
-            onClick={() => copyToClipboard("bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev")}
+            onClick={() => copyToClipboard("bun create esyt@latest -- -vite -ts my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev")}
             onKeyDown={(e) => {
               if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                copyToClipboard("bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev");
+                copyToClipboard("bun create esyt@latest -- -vite -ts my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev");
               }
             }}
           >
@@ -48,14 +48,14 @@ export default function Body() {
               bun
             </p>
             <p className="code mt-2 text-start text-[#BFDBFE] bg-slate-800 px-3 sm:px-4 md:px-7 py-2 sm:py-3 md:py-5 font-bold border border-[#1f354f] rounded-[8px] text-xs sm:text-sm md:text-base">
-              bun create esyt@latest -- -vite -js my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev
+              bun create esyt@latest -- -vite -ts my-app -tailwindcss -react-router -dotenv -axios -i -code -no-git -dev
             </p>
           </div>
           <div className="text-sm sm:text-base text-[#93c5fd]">
             <strong>Common flags:</strong>
             <ul className="list-disc ml-5 mt-2">
               <li><code>-vite</code> / <code>-next</code> — choose framework (ESYT uses React only!)</li>
-              <li><code>-js</code> / <code>-ts</code> — choose language</li>
+              <li><code>-ts</code> / <code>-ts</code> — choose language</li>
               <li><code>my-app</code> — set project directory name</li>
               <li><code>--&lt;pkg&gt;</code> — install package (e.g. <code>--tailwindcss</code>)</li>
               <li><code>-i</code> — run the install command (bun/npm/pnpm i). Use '-no-i' to not automatically run the install command.</li>
