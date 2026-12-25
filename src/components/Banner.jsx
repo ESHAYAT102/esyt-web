@@ -1,10 +1,7 @@
 import Hero from "./ui/Hero";
 import BlurText from "./ui/BlurText";
-import { useState, useEffect } from "react";
 
-export default function Banner() {
-  const [showNotification, setShowNotification] = useState(false);
-  const [notificationVisible, setNotificationVisible] = useState(false);
+export default function Banner({ copyToClipboard }) {
   return (
     <div className="w-full h-screen">
       <div className="absolute top-0 left-0 w-full h-screen -z-20">
@@ -24,22 +21,7 @@ export default function Banner() {
           className="max-w-200 text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-[#BFDBFE] font-black flex text-center justify-center align-middle items-center leading-tight"
         />
         <button
-          onClick={() => {
-            navigator.clipboard.writeText("bun create esyt@latest");
-            // First show the notification element but with invisible state
-            setShowNotification(true);
-            // Small delay before making it visible to ensure the fade-in animation works
-            setTimeout(() => {
-              setNotificationVisible(true);
-            }, 10);
-
-            // Set timer to hide after 3 seconds
-            setTimeout(() => {
-              setNotificationVisible(false);
-              // Delay hiding the notification element until after animation completes
-              setTimeout(() => setShowNotification(false), 300);
-            }, 3000);
-          }}
+          onClick={() => copyToClipboard("bun create esyt@latest")}
           className="text-[#BFDBFE] code mt-8 sm:mt-10 md:mt-12 py-3 sm:py-4 px-4 sm:px-6 text-sm sm:text-base md:text-xl font-black flex gap-2 sm:gap-4 justify-center align-middle items-center rounded-xl sm:rounded-2xl bg-[#BFDBFE20] backdrop-blur-md cursor-pointer hover:bg-[#BFDBFE30] transition-colors duration-200"
         >
           <span className="hidden sm:inline">bun create esyt@latest</span>
@@ -61,30 +43,6 @@ export default function Banner() {
           </span>
         </button>
       </div>
-
-      {/* Notification component */}
-      {showNotification && (
-        <div
-          className={`fixed bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 bg-[#BFDBFE20] backdrop-blur-md text-[#BFDBFE] py-2 sm:py-3 px-4 sm:px-6 rounded-lg shadow-lg flex items-center gap-2 transition-all duration-300 text-sm sm:text-base ${notificationVisible
-            ? "opacity-100 translate-y-0"
-            : "opacity-0 translate-y-10"
-            }`}
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            className="h-4 w-4 sm:h-5 sm:w-5"
-            viewBox="0 0 20 20"
-            fill="currentColor"
-          >
-            <path
-              fillRule="evenodd"
-              d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-              clipRule="evenodd"
-            />
-          </svg>
-          <span className="font-medium">Copied to clipboard!</span>
-        </div>
-      )}
     </div>
   );
 }
